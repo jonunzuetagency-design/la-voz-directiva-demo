@@ -1,33 +1,42 @@
 {
-  "updated": "2026-11-21T16:12:00.475Z",
+  "updated": "2026-11-30T19:38:30.370Z",
   "source": "public-page",
   "channel": {
     "title": "La Voz Directiva ",
     "description": "Podcast sobre negocios, emprendimiento, liderazgo y crecimiento profesional. \nPara emprendedores, empresarios y profesionales que quieren crecer y cuidar su negocio, su equipo y su vida.\n\n🎙️Presentado por David Zabala y Sol Busca.\n\n🔔 No olvides suscribirte al canal para no perderte nuevos episodios y contenido exclusivo.\n",
     "avatar": "https://yt3.googleusercontent.com/EitPY7Q9dVoesAuv8eBG7Q_ovyHdQSCpfCwr3LlrBvGSx2PxwdFlthu41R8jFXMuwQ5Jt1YxTNs=s900-c-k-c0x00ffffff-no-rj",
-    "subscribers": "8,74 K suscriptores",
-    "videoCount": 602,
+    "subscribers": "8,79 K suscriptores",
+    "videoCount": 618,
     "id": "UCEC2FTMDZsVjElyLz6IkJrw",
     "handle": "@lavozdirectiva_"
   },
   "videos": [
     {
+      "id": "wAD2h0WbHqQ",
+      "title": "Finanzas para Emprendedores (experta en +250 startups): 8 Errores que pueden arruinarte",
+      "duration": "1:10:04",
+      "seconds": 4204,
+      "published": "hace 5 días",
+      "views": "499 visualizaciones",
+      "description": "¿Puede una empresa tener beneficios y acabar quebrando? ¿Estás construyendo un negocio rentable o sobreviviendo gracias a las subvenciones? ¿Qué errores financieros pueden poner en peligro tu empresa, incluso cuando está creciendo?",
+      "date": "2026-11-25T16:00:26+00:00"
+    },
+    {
       "id": "72owFEaqhQE",
-      "title": "Experto en Autoconocimiento: Descubre QUIÉN ERES y cuál es tu PROPÓSITO de vida",
+      "title": "Experto en Autoconocimiento: Descubre QUIÉN ERES y cuál es tu Propósito ",
       "duration": "1:30:56",
       "seconds": 5456,
-      "published": "hace 2 días",
-      "views": "245 visualizaciones",
-      "description": "¿Quién eres realmente, más allá de tu profesión y de las etiquetas con las que te identificas? ¿Y si las situaciones que se repiten en tu vida estuvieran mostrándote algo que necesitas descubrir sobre ti mismo? ¿Podemos conocer nuestros tal",
-      "date": "2026-11-19T15:53:38+00:00"
+      "published": "hace 11 días",
+      "views": "1,8 mil visualizaciones",
+      "description": ""
     },
     {
       "id": "9bEnrQZ6wf8",
       "title": "Alpinista extremo (11 ochomiles) 🏔️ 9 lecciones de Vida que me enseñó la Montaña (Alex Txikon)",
       "duration": "1:15:03",
       "seconds": 4503,
-      "published": "hace 10 días",
-      "views": "78 mil visualizaciones",
+      "published": "hace 2 semanas",
+      "views": "95 mil visualizaciones",
       "description": ""
     },
     {
@@ -35,8 +44,8 @@
       "title": "Ingeniera española en Harvard y MIT: \"Lo que aprendí para Emprender y transformar el Mundo Rural\"",
       "duration": "1:11:38",
       "seconds": 4298,
-      "published": "hace 2 semanas",
-      "views": "4,9 mil visualizaciones",
+      "published": "hace 3 semanas",
+      "views": "5,2 mil visualizaciones",
       "description": ""
     },
     {
@@ -44,8 +53,8 @@
       "title": "Cardiólogo de Induráin: las Señales que da tu Corazón antes de un Infarto 🩺",
       "duration": "1:13:24",
       "seconds": 4404,
-      "published": "hace 4 semanas",
-      "views": "46 mil visualizaciones",
+      "published": "hace 1 mes",
+      "views": "47 mil visualizaciones",
       "description": ""
     },
     {
@@ -54,7 +63,7 @@
       "duration": "1:04:48",
       "seconds": 3888,
       "published": "hace 1 mes",
-      "views": "mil visualizaciones",
+      "views": "1,1 mil visualizaciones",
       "description": ""
     },
     {
@@ -63,7 +72,7 @@
       "duration": "1:18:58",
       "seconds": 4738,
       "published": "hace 1 mes",
-      "views": "895 visualizaciones",
+      "views": "906 visualizaciones",
       "description": ""
     },
     {
@@ -77,11 +86,11 @@
     },
     {
       "id": "DJsU3zwpuds",
-      "title": "Lo que aprendimos de +40 Líderes: 13 Lecciones (y 3 cualidades) para tener éxito Emprendiendo",
+      "title": "Nunca te sentirás preparado para emprender: 13 lecciones de más de 40 líderes",
       "duration": "58:46",
       "seconds": 3526,
       "published": "hace 2 meses",
-      "views": "385 visualizaciones",
+      "views": "391 visualizaciones",
       "description": ""
     },
     {
@@ -89,8 +98,8 @@
       "title": "“Dirijo varias empresas a la vez”: así trabaja una DIRECTIVA INTERIM (Premio Mejor Directiva 2025)",
       "duration": "1:06:24",
       "seconds": 3984,
-      "published": "hace 3 meses",
-      "views": "912 visualizaciones",
+      "published": "hace 4 meses",
+      "views": "931 visualizaciones",
       "description": ""
     },
     {
@@ -99,7 +108,7 @@
       "duration": "1:02:10",
       "seconds": 3730,
       "published": "hace 4 meses",
-      "views": "491 visualizaciones",
+      "views": "492 visualizaciones",
       "description": ""
     },
     {
@@ -107,8 +116,8 @@
       "title": "💼 Ex-Director General de ELKARGI: el Arte de Liderar, la soledad del CEO y el Futuro de las Empresas",
       "duration": "1:20:17",
       "seconds": 4817,
-      "published": "hace 4 meses",
-      "views": "352 visualizaciones",
+      "published": "hace 5 meses",
+      "views": "354 visualizaciones",
       "description": ""
     },
     {
@@ -117,7 +126,7 @@
       "duration": "1:11:34",
       "seconds": 4294,
       "published": "hace 5 meses",
-      "views": "524 visualizaciones",
+      "views": "525 visualizaciones",
       "description": ""
     },
     {
@@ -126,7 +135,7 @@
       "duration": "1:09:07",
       "seconds": 4147,
       "published": "hace 5 meses",
-      "views": "865 visualizaciones",
+      "views": "883 visualizaciones",
       "description": ""
     },
     {
@@ -134,8 +143,8 @@
       "title": "Inversor en 50 startups y profesor del IESE: ”Evita estos 7 errores al emprender” (Mathieu Carenzo)",
       "duration": "1:15:23",
       "seconds": 4523,
-      "published": "hace 5 meses",
-      "views": "603 visualizaciones",
+      "published": "hace 6 meses",
+      "views": "609 visualizaciones",
       "description": ""
     },
     {
@@ -144,7 +153,7 @@
       "duration": "1:09:57",
       "seconds": 4197,
       "published": "hace 6 meses",
-      "views": "311 visualizaciones",
+      "views": "312 visualizaciones",
       "description": ""
     },
     {
@@ -152,7 +161,7 @@
       "title": "Experto Geopolítica🌏 Europa y Empresas ante escenario de máxima incertidumbre global (la era Trump)",
       "duration": "1:10:00",
       "seconds": 4200,
-      "published": "hace 6 meses",
+      "published": "hace 7 meses",
       "views": "4,1 mil visualizaciones",
       "description": ""
     },
@@ -162,7 +171,7 @@
       "duration": "1:05:35",
       "seconds": 3935,
       "published": "hace 7 meses",
-      "views": "498 visualizaciones",
+      "views": "499 visualizaciones",
       "description": ""
     },
     {
@@ -180,7 +189,7 @@
       "duration": "58:04",
       "seconds": 3484,
       "published": "hace 8 meses",
-      "views": "486 visualizaciones",
+      "views": "490 visualizaciones",
       "description": ""
     },
     {
@@ -198,7 +207,7 @@
       "duration": "1:12:00",
       "seconds": 4320,
       "published": "hace 9 meses",
-      "views": "821 visualizaciones",
+      "views": "845 visualizaciones",
       "description": ""
     },
     {
@@ -207,7 +216,7 @@
       "duration": "8:09",
       "seconds": 489,
       "published": "hace 9 meses",
-      "views": "1,9 mil visualizaciones",
+      "views": "2 mil visualizaciones",
       "description": ""
     },
     {
@@ -225,7 +234,7 @@
       "duration": "12:15",
       "seconds": 735,
       "published": "hace 10 meses",
-      "views": "78 visualizaciones",
+      "views": "80 visualizaciones",
       "description": ""
     },
     {
@@ -234,7 +243,7 @@
       "duration": "1:08:26",
       "seconds": 4106,
       "published": "hace 11 meses",
-      "views": "692 visualizaciones",
+      "views": "696 visualizaciones",
       "description": ""
     },
     {
@@ -242,8 +251,8 @@
       "title": "Autor libro Bitcoin | Qué es, Cómo funciona | Lo que SÍ o SÍ tienes que saber sobre el Dinero💲",
       "duration": "1:01:13",
       "seconds": 3673,
-      "published": "hace 11 meses",
-      "views": "747 visualizaciones",
+      "published": "hace 1 año",
+      "views": "750 visualizaciones",
       "description": ""
     },
     {
@@ -252,7 +261,7 @@
       "duration": "1:16:10",
       "seconds": 4570,
       "published": "hace 1 año",
-      "views": "917 visualizaciones",
+      "views": "932 visualizaciones",
       "description": ""
     },
     {
@@ -261,7 +270,7 @@
       "duration": "14:33",
       "seconds": 873,
       "published": "hace 1 año",
-      "views": "152 visualizaciones",
+      "views": "160 visualizaciones",
       "description": ""
     },
     {
@@ -270,16 +279,54 @@
       "duration": "8:28",
       "seconds": 508,
       "published": "hace 1 año",
-      "views": "83 visualizaciones",
+      "views": "85 visualizaciones",
+      "description": ""
+    }
+  ],
+  "popular": [
+    {
+      "id": "lJarHybdQXs",
+      "title": "Experta Nº1 en LINKEDIN: \"4 PASOS para exprimir esta herramienta y posicionar tu MARCA PROFESIONAL\"",
+      "duration": "1:12:45",
+      "seconds": 4365,
+      "published": "hace 1 año",
+      "views": "97 mil visualizaciones",
       "description": ""
     },
     {
-      "id": "udX6rPfGCiM",
-      "title": "Cómo gestionar Gmail con Inteligencia Artificial y ahorrar tiempo 🤖",
-      "duration": "9:33",
-      "seconds": 573,
+      "id": "9bEnrQZ6wf8",
+      "title": "Alpinista extremo (11 ochomiles) 🏔️ 9 lecciones de Vida que me enseñó la Montaña (Alex Txikon)",
+      "duration": "1:15:03",
+      "seconds": 4503,
+      "published": "hace 2 semanas",
+      "views": "95 mil visualizaciones",
+      "description": ""
+    },
+    {
+      "id": "r6VGNv7x1To",
+      "title": "Cardiólogo de Induráin: las Señales que da tu Corazón antes de un Infarto 🩺",
+      "duration": "1:13:24",
+      "seconds": 4404,
+      "published": "hace 1 mes",
+      "views": "47 mil visualizaciones",
+      "description": ""
+    },
+    {
+      "id": "lFz-TnrRS3s",
+      "title": "Experta en IA: 5 Pasos y 3 Herramientas TOP para Automatizar tu Negocio hoy👨🏻‍💻(Tutorial desde 0)",
+      "duration": "1:19:20",
+      "seconds": 4760,
       "published": "hace 1 año",
-      "views": "67 visualizaciones",
+      "views": "10 mil visualizaciones",
+      "description": ""
+    },
+    {
+      "id": "tky8JvgfJcg",
+      "title": "Fundador IKEA Vasco: \"Soñaba con vender 30.000€ al mes, hoy vendo más en un día\" (Enrique Arrillaga)",
+      "duration": "1:09:11",
+      "seconds": 4151,
+      "published": "hace 1 año",
+      "views": "9,2 mil visualizaciones",
       "description": ""
     }
   ]

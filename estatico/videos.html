@@ -4,19 +4,19 @@
     <meta name="robots" content="noindex, nofollow" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Episodios completos · La Voz Directiva</title>
+  <title>Todos los episodios · La Voz Directiva</title>
   <meta name="description" content="Todos los episodios completos de La Voz Directiva (más de 45 minutos): liderazgo, emprendimiento, mente y salud, tecnología y economía. Míralos aquí o en YouTube." />
   <meta name="theme-color" content="#12112a" />
   <link rel="icon" type="image/svg+xml" href="/la-voz-directiva-demo/estatico/favicon.svg" />
-  <meta property="og:title" content="Episodios completos · La Voz Directiva" />
+  <meta property="og:title" content="Todos los episodios · La Voz Directiva" />
   <meta property="og:image" content="/la-voz-directiva-demo/estatico/img/invitados.jpg" />
   <link rel="preconnect" href="https://i.ytimg.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,800;1,900&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/videos-C1Gwsq7r.js?v=mx3spvps"></script>
-  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-CacFVsj_.js?v=mx3spvps">
-  <link rel="stylesheet" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-p2QHuySG.css?v=mx3spvps">
+  <script type="module" crossorigin src="/assets/videos-DWLRX47f.js?v=mx9461sp"></script>
+  <link rel="modulepreload" crossorigin href="/assets/data-B7MCc-tX.js?v=mx9461sp">
+  <link rel="stylesheet" crossorigin href="/assets/data-Bs-f7yBm.css?v=mx9461sp">
 </head>
 <body data-theme="night" data-page="videos">
   <a class="skip" href="#main">Saltar al contenido</a>
@@ -43,15 +43,14 @@
     </a>
     <nav class="nav" id="nav" aria-label="Principal">
       <ul>
-        <li><a href="/la-voz-directiva-demo/estatico/#ultimo">Último episodio</a></li>
         <li><a href="/la-voz-directiva-demo/estatico/videos.html" aria-current="page">Episodios</a></li>
         <li><a href="/la-voz-directiva-demo/estatico/#temas">Temas</a></li>
         <li><a href="/la-voz-directiva-demo/estatico/#presentadores">Quiénes somos</a></li>
         <li><a href="/la-voz-directiva-demo/estatico/#colabora">Colabora</a></li>
-        <li class="nav__cta-m"><a class="btn" href="https://www.youtube.com/@lavozdirectiva_?sub_confirmation=1" target="_blank" rel="noopener"><span>Suscríbete en YouTube</span></a></li>
+        <li class="nav__cta-m"><a class="btn" href="#newsletter" data-newsletter><span>Suscríbete</span></a></li>
       </ul>
     </nav>
-    <a class="btn btn--sm header__cta" href="https://www.youtube.com/@lavozdirectiva_?sub_confirmation=1" target="_blank" rel="noopener"><span>Suscríbete</span></a>
+    <a class="btn btn--sm header__cta" href="#newsletter" data-newsletter><span>Suscríbete</span></a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="sr">Abrir menú</span><i></i><i></i></button>
   </header>
 
@@ -100,5 +99,30 @@
     </div>
   </footer>
 
+  <!-- POP-UP NEWSLETTER -->
+  <dialog class="nlpop" aria-labelledby="nlpop-t">
+    <button class="nlpop__x" type="button" data-nl-close aria-label="Cerrar">×</button>
+    <div class="nlpop__form-wrap">
+      <p class="nlpop__tag">Newsletter</p>
+      <h2 class="nlpop__t" id="nlpop-t">Suscríbete a nuestra newsletter <span class="serif">y sé el primero en enterarte de todo.</span></h2>
+      <p class="nlpop__d">Nuevos episodios, invitados y lo mejor de cada conversación, directo a tu correo.</p>
+      <form class="nlpop__form" novalidate>
+        <div class="nlpop__row">
+          <label><span>Nombre</span><input name="nombre" type="text" autocomplete="given-name" required /></label>
+          <label><span>Apellido</span><input name="apellido" type="text" autocomplete="family-name" required /></label>
+        </div>
+        <label><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
+        <p class="nlpop__err" role="alert" hidden>Rellena tu nombre, apellido y un email válido.</p>
+        <button class="btn nlpop__send" type="submit"><span>Suscribirme</span></button>
+        <p class="nlpop__legal">Solo te escribiremos sobre La Voz Directiva. Puedes darte de baja cuando quieras. <span class="pending">[PENDIENTE: enlace a privacidad]</span></p>
+      </form>
+    </div>
+    <div class="nlpop__ok" hidden>
+      <p class="nlpop__tag">¡Hecho!</p>
+      <h2 class="nlpop__t">Gracias, <span class="serif" data-nl-name></span>.</h2>
+      <p class="nlpop__d">Ya estás en la lista. Te avisaremos del próximo episodio.</p>
+      <button class="btn" type="button" data-nl-close><span>Cerrar</span></button>
+    </div>
+  </dialog>
 </body>
 </html>

@@ -12,14 +12,37 @@
   <meta property="og:image" content="/la-voz-directiva-demo/estatico/img/invitados.jpg" />
   <link rel="preload" href="/la-voz-directiva-demo/estatico/data/videos.json" as="fetch" crossorigin="anonymous" />
   <link rel="preconnect" href="https://i.ytimg.com" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,800;1,900&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/videos-DqJcMBTU.js?v=mxaa2fyt"></script>
-  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-DxxW1Z5D.js?v=mxaa2fyt">
-  <link rel="stylesheet" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-CTO3b8-w.css?v=mxaa2fyt">
+  <!-- TRANSICIÓN ENTRE PÁGINAS (cortina, igual que en la web de Ángel): CSS crítico inline para que el primer
+       pintado de la página nueva ya salga tapado, sin esperar al CSS ni al JS. -->
+  <style>
+    html { background: #12112a; }
+    #curtain { position: fixed; inset: 0; z-index: 400; overflow: hidden; pointer-events: none; transform: translate3d(0, -100%, 0); will-change: transform; }
+    #curtain .ct-in { position: absolute; inset: 0; background: #12112a; display: grid; place-items: center; transform: translate3d(0, 100%, 0); will-change: transform; }
+    #curtain .ct-in::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: #ef7d16; }
+    html.pt #curtain, html.pt #curtain .ct-in { transform: none; }
+    .ct-logo { font-family: 'Raleway', system-ui, sans-serif; font-weight: 900; color: #f3f0ea; text-align: center; line-height: .95; letter-spacing: -.01em; }
+    .ct-logo__top { display: flex; align-items: center; font-size: clamp(38px, 6vw, 72px); }
+    .ct-logo__top svg { width: .86em; height: .86em; color: #ef7d16; margin: 0 .02em; }
+    .ct-logo__bot { display: block; font-size: clamp(19px, 3vw, 36px); letter-spacing: .02em; }
+    html.pt .intro, html.seen .intro { display: none; }
+  </style>
+  <script>
+    (function () {
+      var h = document.documentElement;
+      try { if (sessionStorage.getItem('pt') || document.prerendering) h.classList.add('pt'); if (sessionStorage.getItem('seen')) h.classList.add('seen'); } catch (e) {}
+    })();
+  </script>
+  <script type="speculationrules">
+    { "prerender": [{ "source": "document", "eagerness": "moderate",
+        "where": { "and": [ { "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [href^=mailto], [data-no-prerender]" } } ] } }] }
+  </script>
+  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/videos-D5g7db_K.js?v=mxj9bq2w"></script>
+  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/newsletter-CqeS6-X6.js?v=mxj9bq2w">
+  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-B_rw2wG-.js?v=mxj9bq2w">
+  <link rel="stylesheet" crossorigin href="/la-voz-directiva-demo/estatico/assets/newsletter-DgOzbdfo.css?v=mxj9bq2w">
 </head>
 <body data-theme="night" data-page="videos">
+  <div id="curtain" aria-hidden="true"><div class="ct-in"><span class="ct-logo"><span class="ct-logo__top">LA V<svg viewBox="0 0 100 100"><circle cx="52" cy="47" r="37" fill="none" stroke="currentColor" stroke-width="14" /><path d="M27 72 13 95l29-12z" fill="currentColor" /><circle cx="38" cy="47" r="5.5" fill="currentColor" /><circle cx="52" cy="47" r="5.5" fill="currentColor" /><circle cx="66" cy="47" r="5.5" fill="currentColor" /></svg>Z</span><span class="ct-logo__bot">DIRECTIVA</span></span></div></div>
   <a class="skip" href="#main">Saltar al contenido</a>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -96,12 +119,12 @@
   <footer class="footer">
     <div class="wrap">
       <p class="footer__big" aria-hidden="true">La V<span class="ht__o"><svg class="bubble"><use href="#bubble" /></svg></span>z</p>
-      <div class="footer__row"><p>© 2026 La Voz Directiva · <a href="mailto:lavozdirectiva@gmail.com">lavozdirectiva@gmail.com</a></p><p><a href="/la-voz-directiva-demo/estatico/">Volver al inicio</a></p></div>
+      <div class="footer__row"><p>© 2026 La Voz Directiva · <a href="mailto:lavozdirectiva@gmail.com">lavozdirectiva@gmail.com</a></p><p class="legal-links"><a href="/la-voz-directiva-demo/estatico/aviso-legal.html">Aviso legal</a> · <a href="/la-voz-directiva-demo/estatico/privacidad.html">Privacidad</a> · <a href="/la-voz-directiva-demo/estatico/cookies.html">Cookies</a></p></div>
     </div>
   </footer>
 
   <!-- POP-UP NEWSLETTER -->
-  <dialog class="nlpop" aria-labelledby="nlpop-t">
+  <dialog data-lenis-prevent class="nlpop" aria-labelledby="nlpop-t">
     <button class="nlpop__x" type="button" data-nl-close aria-label="Cerrar">×</button>
     <div class="nlpop__form-wrap">
       <p class="nlpop__tag">Newsletter</p>
@@ -109,13 +132,15 @@
       <p class="nlpop__d">Nuevos episodios, invitados y lo mejor de cada conversación, directo a tu correo.</p>
       <form class="nlpop__form" novalidate>
         <div class="nlpop__row">
-          <label><span>Nombre</span><input name="nombre" type="text" autocomplete="given-name" required /></label>
-          <label><span>Apellido</span><input name="apellido" type="text" autocomplete="family-name" required /></label>
+          <label><span>Nombre <b class="req" aria-hidden="true">*</b></span><input name="nombre" type="text" autocomplete="given-name" required /></label>
+          <label><span>Apellido <b class="req" aria-hidden="true">*</b></span><input name="apellido" type="text" autocomplete="family-name" required /></label>
         </div>
-        <label><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
-        <p class="nlpop__err" role="alert" hidden>Rellena tu nombre, apellido y un email válido.</p>
+        <label><span>Email <b class="req" aria-hidden="true">*</b></span><input name="email" type="email" autocomplete="email" required /></label>
+        <p class="nlpop__err" role="alert" hidden>Rellena tu nombre, apellido y un email válido, y marca la casilla de la política de privacidad.</p>
+        <label class="nlpop__ck"><input type="checkbox" name="acepto" value="si" required /><span><b class="req" aria-hidden="true">*</b> He leído la <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">política de privacidad</a> y quiero recibir la newsletter de La Voz Directiva.</span></label>
+        <p class="nlpop__req"><b class="req">*</b> Campos obligatorios</p>
         <button class="btn nlpop__send" type="submit"><span>Suscribirme</span></button>
-        <p class="nlpop__legal">Solo te escribiremos sobre La Voz Directiva. Puedes darte de baja cuando quieras. <span class="pending">[PENDIENTE: enlace a privacidad]</span></p>
+        <p class="nlpop__legal"><b>Responsable:</b> En Clave de Sol Comunicación y Eventos, S.L.U. <b>Finalidad:</b> enviarte la newsletter de La Voz Directiva. <b>Legitimación:</b> tu consentimiento. <b>Destinatarios:</b> no se ceden datos a terceros, salvo a nuestros proveedores de correo y envío. <b>Derechos:</b> acceso, rectificación, supresión y demás, escribiendo a lavozdirectiva@gmail.com. Puedes darte de baja cuando quieras. <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">Más información</a>.</p>
       </form>
     </div>
     <div class="nlpop__ok" hidden>

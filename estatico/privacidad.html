@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta name="robots" content="noindex, nofollow" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de privacidad · La Voz Directiva</title>
+  <meta name="description" content="Cómo trata La Voz Directiva tus datos personales: newsletter, contacto, redes sociales y tus derechos." />
+  <meta name="theme-color" content="#12112a" />
+  <link rel="icon" type="image/svg+xml" href="/la-voz-directiva-demo/estatico/favicon.svg" />
+  <!-- TRANSICIÓN ENTRE PÁGINAS (cortina, igual que en la web de Ángel): CSS crítico inline para que el primer
+       pintado de la página nueva ya salga tapado, sin esperar al CSS ni al JS. -->
+  <style>
+    html { background: #12112a; }
+    #curtain { position: fixed; inset: 0; z-index: 400; overflow: hidden; pointer-events: none; transform: translate3d(0, -100%, 0); will-change: transform; }
+    #curtain .ct-in { position: absolute; inset: 0; background: #12112a; display: grid; place-items: center; transform: translate3d(0, 100%, 0); will-change: transform; }
+    #curtain .ct-in::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: #ef7d16; }
+    html.pt #curtain, html.pt #curtain .ct-in { transform: none; }
+    .ct-logo { font-family: 'Raleway', system-ui, sans-serif; font-weight: 900; color: #f3f0ea; text-align: center; line-height: .95; letter-spacing: -.01em; }
+    .ct-logo__top { display: flex; align-items: center; font-size: clamp(38px, 6vw, 72px); }
+    .ct-logo__top svg { width: .86em; height: .86em; color: #ef7d16; margin: 0 .02em; }
+    .ct-logo__bot { display: block; font-size: clamp(19px, 3vw, 36px); letter-spacing: .02em; }
+    html.pt .intro, html.seen .intro { display: none; }
+  </style>
+  <script>
+    (function () {
+      var h = document.documentElement;
+      try { if (sessionStorage.getItem('pt') || document.prerendering) h.classList.add('pt'); if (sessionStorage.getItem('seen')) h.classList.add('seen'); } catch (e) {}
+    })();
+  </script>
+  <script type="speculationrules">
+    { "prerender": [{ "source": "document", "eagerness": "moderate",
+        "where": { "and": [ { "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [href^=mailto], [data-no-prerender]" } } ] } }] }
+  </script>
+  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/newsletter-CqeS6-X6.js?v=mxj9bq2w"></script>
+  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/legal-BxHOZnwF.js?v=mxj9bq2w"></script>
+  <link rel="stylesheet" crossorigin href="/la-voz-directiva-demo/estatico/assets/newsletter-DgOzbdfo.css?v=mxj9bq2w">
+</head>
+<body data-theme="night" data-page="legal">
+  <div id="curtain" aria-hidden="true"><div class="ct-in"><span class="ct-logo"><span class="ct-logo__top">LA V<svg viewBox="0 0 100 100"><circle cx="52" cy="47" r="37" fill="none" stroke="currentColor" stroke-width="14" /><path d="M27 72 13 95l29-12z" fill="currentColor" /><circle cx="38" cy="47" r="5.5" fill="currentColor" /><circle cx="52" cy="47" r="5.5" fill="currentColor" /><circle cx="66" cy="47" r="5.5" fill="currentColor" /></svg>Z</span><span class="ct-logo__bot">DIRECTIVA</span></span></div></div>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="bubble" viewBox="0 0 100 100">
+      <circle cx="52" cy="47" r="37" fill="none" stroke="currentColor" stroke-width="14" />
+      <path d="M27 72 13 95l29-12z" fill="currentColor" />
+      <circle cx="38" cy="47" r="5.5" fill="currentColor" /><circle cx="52" cy="47" r="5.5" fill="currentColor" /><circle cx="66" cy="47" r="5.5" fill="currentColor" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" /></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8" /></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18" /></symbol>
+  </svg>
+  <header class="header">
+    <a class="logo" href="/la-voz-directiva-demo/estatico/" aria-label="La Voz Directiva, inicio">
+      <span class="logo__top">LA V<svg class="logo__o bubble" aria-hidden="true"><use href="#bubble" /></svg>Z</span>
+      <span class="logo__bot">DIRECTIVA</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="/la-voz-directiva-demo/estatico/#populares">Más vistos</a></li>
+        <li><a href="/la-voz-directiva-demo/estatico/#presentadores">Quiénes somos</a></li>
+        <li><a href="/la-voz-directiva-demo/estatico/#colabora">Colabora</a></li>
+        <li class="nav__cta-m"><a class="btn" href="#newsletter" data-newsletter><span>Suscríbete</span></a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--sm header__cta" href="#newsletter" data-newsletter><span>Suscríbete</span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="sr">Abrir menú</span><i></i><i></i></button>
+  </header>
+  <main id="main" class="legal">
+    <div class="wrap">
+      <h1>Política de privacidad</h1>
+      <p class="upd">Última actualización: 11 de diciembre de 2026</p>
+
+      <h2>1. Responsable del tratamiento</h2>
+      <ul>
+        <li><b>Responsable:</b> EN CLAVE DE SOL COMUNICACIÓN Y EVENTOS, S.L.U.</li>
+        <li><b>NIF:</b> B02949378</li>
+        <li><b>Domicilio:</b> Portuetxe 25 B, oficina 215, Donostia-San Sebastián (Gipuzkoa)</li>
+        <li><b>Correo electrónico:</b> <a href="mailto:lavozdirectiva@gmail.com">lavozdirectiva@gmail.com</a></li>
+      </ul>
+      <p>Tratamos tus datos de acuerdo con el Reglamento (UE) 2016/679 General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+
+      <h2>2. Qué datos tratamos, para qué y con qué base legal</h2>
+      <p>Puedes navegar por la web sin facilitarnos ningún dato personal. Solo tratamos los datos que nos das voluntariamente y los datos técnicos imprescindibles para que la web funcione:</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Cuándo</th><th>Datos</th><th>Finalidad</th><th>Base legal</th><th>Plazo de conservación</th></tr></thead>
+        <tbody>
+          <tr><td>Te suscribes a la newsletter</td><td>Nombre, apellido y correo electrónico</td><td>Enviarte por email la newsletter de La Voz Directiva: nuevos episodios, invitados y novedades del podcast</td><td>Tu consentimiento (art. 6.1.a RGPD), que das al marcar la casilla</td><td>Hasta que te des de baja o retires tu consentimiento</td></tr>
+          <tr><td>Nos escribes por email (para ser invitado, colaborar u organizar un evento, o con cualquier consulta)</td><td>Los que incluyas en tu mensaje: nombre, correo, empresa, cargo, teléfono…</td><td>Responderte y gestionar tu solicitud. Si llegamos a un acuerdo, organizar la grabación, la colaboración o el evento</td><td>Nuestro interés legítimo en atender a quien nos escribe (art. 6.1.f RGPD) y, si procede, la aplicación de medidas precontractuales o el contrato (art. 6.1.b RGPD)</td><td>El tiempo necesario para atender tu solicitud. Si hay relación comercial, hasta 6 años por obligaciones mercantiles y fiscales (art. 30 del Código de Comercio)</td></tr>
+          <tr><td>Interactúas con nuestros perfiles en redes sociales</td><td>Los que publiques o nos envíes en la red social</td><td>Responder a tus mensajes y comentarios y dar a conocer el podcast</td><td>Nuestro interés legítimo (art. 6.1.f RGPD) y tu consentimiento cuando sea necesario</td><td>Mientras se mantenga la interacción o hasta que nos pidas su supresión</td></tr>
+          <tr><td>Visitas la web</td><td>Dirección IP, tipo de navegador y dispositivo, fecha y hora de la visita, páginas solicitadas</td><td>Mostrarte la web y mantener su seguridad (registros técnicos del servidor)</td><td>Nuestro interés legítimo en que la web funcione y sea segura (art. 6.1.f RGPD)</td><td>El tiempo que el proveedor de alojamiento conserva sus registros técnicos, por lo general unos pocos días o semanas</td></tr>
+        </tbody>
+      </table></div>
+      <p>No tomamos decisiones automatizadas ni elaboramos perfiles con tus datos, y no los usamos para finalidades distintas de las indicadas.</p>
+
+      <h2>3. Destinatarios</h2>
+      <p>No vendemos ni cedemos tus datos a terceros, salvo obligación legal. Para prestar el servicio contamos con proveedores que solo acceden a los datos necesarios para su función, por cuenta nuestra y bajo contrato de encargo de tratamiento (art. 28 RGPD):</p>
+      <ul>
+        <li><b>Correo electrónico:</b> Google Ireland Ltd. (Gmail), donde recibimos tus mensajes y altas en la newsletter.</li>
+        <li><b>Alojamiento web:</b> nuestro proveedor de hosting, que sirve la web y guarda los registros técnicos.</li>
+        <li><b>Envío de la newsletter:</b> la plataforma de email marketing que utilicemos para enviarla.</li>
+      </ul>
+      <p>Algunos de estos proveedores, o sus matrices, pueden estar fuera del Espacio Económico Europeo, por ejemplo en Estados Unidos. En ese caso, la transferencia se ampara en el Marco de Privacidad de Datos UE-EE. UU. (Data Privacy Framework), en una decisión de adecuación de la Comisión Europea o en cláusulas contractuales tipo aprobadas por ella.</p>
+      <p><b>YouTube.</b> Los vídeos de la web se reproducen desde YouTube, de Google Ireland Ltd. Solo se cargan si lo aceptas al pulsar un vídeo; a partir de ese momento, Google trata tus datos como responsable independiente según su <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener">política de privacidad</a>. Las miniaturas de los vídeos se cargan desde los servidores de imágenes de YouTube (i.ytimg.com), que reciben tu dirección IP para mostrártelas, sin instalar cookies. Más información en la <a href="/la-voz-directiva-demo/estatico/cookies.html">Política de cookies</a>.</p>
+      <p><b>Redes sociales.</b> Si visitas nuestros perfiles en YouTube, Spotify, Instagram, LinkedIn, TikTok o X, cada plataforma trata tus datos según su propia política de privacidad.</p>
+
+      <h2>4. Tus derechos</h2>
+      <p>Puedes ejercer en cualquier momento tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, así como retirar el consentimiento que nos hayas dado, sin que ello afecte a la licitud del tratamiento anterior. Para ello, escríbenos a <a href="mailto:lavozdirectiva@gmail.com">lavozdirectiva@gmail.com</a> o a <a href="mailto:info@enclavedesolss.com">info@enclavedesolss.com</a>, o por correo postal a Portuetxe 25 B, oficina 215, Donostia-San Sebastián (Gipuzkoa), indicando qué derecho quieres ejercer. Si tenemos dudas razonables sobre tu identidad, podremos pedirte información adicional para confirmarla.</p>
+      <p>Para darte de baja de la newsletter basta con usar el enlace que incluye cada envío o escribirnos.</p>
+      <p>Si consideras que no hemos tratado bien tus datos, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).</p>
+
+      <h2>5. Edad mínima</h2>
+      <p>Para suscribirte a la newsletter o enviarnos tus datos debes tener al menos 14 años (art. 7 LOPDGDD).</p>
+
+      <h2>6. Exactitud de los datos</h2>
+      <p>Garantizas que los datos que nos facilitas son verdaderos y están actualizados. Si nos das datos de otra persona, debes contar con su autorización.</p>
+
+      <h2>7. Seguridad</h2>
+      <p>Aplicamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a pérdida, alteración o accesos no autorizados. Entre ellas está la conexión cifrada (HTTPS) de toda la web.</p>
+
+      <h2>8. Cambios en esta política</h2>
+      <p>Podemos actualizar esta política para adaptarla a cambios legales o de la web. Publicaremos aquí la versión vigente con su fecha de actualización y, si el cambio es importante, avisaremos a los suscriptores de la newsletter.</p>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__big" aria-hidden="true">La V<span class="ht__o"><svg class="bubble"><use href="#bubble" /></svg></span>z</p>
+      <div class="footer__row"><p>© 2026 La Voz Directiva · <a href="mailto:lavozdirectiva@gmail.com">lavozdirectiva@gmail.com</a></p><p class="legal-links"><a href="/la-voz-directiva-demo/estatico/aviso-legal.html">Aviso legal</a> · <a href="/la-voz-directiva-demo/estatico/privacidad.html">Privacidad</a> · <a href="/la-voz-directiva-demo/estatico/cookies.html">Cookies</a></p></div>
+    </div>
+  </footer>
+  <!-- POP-UP NEWSLETTER -->
+  <dialog data-lenis-prevent class="nlpop" aria-labelledby="nlpop-t">
+    <button class="nlpop__x" type="button" data-nl-close aria-label="Cerrar">×</button>
+    <div class="nlpop__form-wrap">
+      <p class="nlpop__tag">Newsletter</p>
+      <h2 class="nlpop__t" id="nlpop-t">Suscríbete a nuestra newsletter <span class="serif">y sé el primero en enterarte de todo.</span></h2>
+      <p class="nlpop__d">Nuevos episodios, invitados y lo mejor de cada conversación, directo a tu correo.</p>
+      <form class="nlpop__form" novalidate>
+        <div class="nlpop__row">
+          <label><span>Nombre</span><input name="nombre" type="text" autocomplete="given-name" required /></label>
+          <label><span>Apellido</span><input name="apellido" type="text" autocomplete="family-name" required /></label>
+        </div>
+        <label><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
+        <p class="nlpop__err" role="alert" hidden>Rellena tu nombre, apellido y un email válido, y marca la casilla de la política de privacidad.</p>
+        <label class="nlpop__ck"><input type="checkbox" name="acepto" value="si" required /><span>He leído la <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">política de privacidad</a> y quiero recibir la newsletter de La Voz Directiva.</span></label>
+        <button class="btn nlpop__send" type="submit"><span>Suscribirme</span></button>
+        <p class="nlpop__legal"><b>Responsable:</b> En Clave de Sol Comunicación y Eventos, S.L.U. <b>Finalidad:</b> enviarte la newsletter de La Voz Directiva. <b>Legitimación:</b> tu consentimiento. <b>Destinatarios:</b> no se ceden datos a terceros, salvo a nuestros proveedores de correo y envío. <b>Derechos:</b> acceso, rectificación, supresión y demás, escribiendo a lavozdirectiva@gmail.com. Puedes darte de baja cuando quieras. <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">Más información</a>.</p>
+      </form>
+    </div>
+    <div class="nlpop__ok" hidden>
+      <p class="nlpop__tag">¡Hecho!</p>
+      <h2 class="nlpop__t">Gracias, <span class="serif" data-nl-name></span>.</h2>
+      <p class="nlpop__d">Ya estás en la lista. Te avisaremos del próximo episodio.</p>
+      <button class="btn" type="button" data-nl-close><span>Cerrar</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

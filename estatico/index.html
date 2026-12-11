@@ -16,9 +16,6 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="/la-voz-directiva-demo/estatico/data/videos.json" as="fetch" crossorigin="anonymous" />
   <link rel="preconnect" href="https://i.ytimg.com" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,800;1,900&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,11 +27,37 @@
     "sameAs": ["https://www.youtube.com/@lavozdirectiva_", "https://open.spotify.com/show/1nNjMTsOktDxukSobArgyw", "https://www.instagram.com/lavozdirectiva/", "https://www.linkedin.com/company/lavozdirectiva", "https://www.tiktok.com/@lavozdirectiva", "https://x.com/lavozdirectiva"]
   }
   </script>
-  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/main-DKkje813.js?v=mxaa2fyt"></script>
-  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-DxxW1Z5D.js?v=mxaa2fyt">
-  <link rel="stylesheet" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-CTO3b8-w.css?v=mxaa2fyt">
+  <!-- TRANSICIÓN ENTRE PÁGINAS (cortina, igual que en la web de Ángel): CSS crítico inline para que el primer
+       pintado de la página nueva ya salga tapado, sin esperar al CSS ni al JS. -->
+  <style>
+    html { background: #12112a; }
+    #curtain { position: fixed; inset: 0; z-index: 400; overflow: hidden; pointer-events: none; transform: translate3d(0, -100%, 0); will-change: transform; }
+    #curtain .ct-in { position: absolute; inset: 0; background: #12112a; display: grid; place-items: center; transform: translate3d(0, 100%, 0); will-change: transform; }
+    #curtain .ct-in::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: #ef7d16; }
+    html.pt #curtain, html.pt #curtain .ct-in { transform: none; }
+    .ct-logo { font-family: 'Raleway', system-ui, sans-serif; font-weight: 900; color: #f3f0ea; text-align: center; line-height: .95; letter-spacing: -.01em; }
+    .ct-logo__top { display: flex; align-items: center; font-size: clamp(38px, 6vw, 72px); }
+    .ct-logo__top svg { width: .86em; height: .86em; color: #ef7d16; margin: 0 .02em; }
+    .ct-logo__bot { display: block; font-size: clamp(19px, 3vw, 36px); letter-spacing: .02em; }
+    html.pt .intro, html.seen .intro { display: none; }
+  </style>
+  <script>
+    (function () {
+      var h = document.documentElement;
+      try { if (sessionStorage.getItem('pt') || document.prerendering) h.classList.add('pt'); if (sessionStorage.getItem('seen')) h.classList.add('seen'); } catch (e) {}
+    })();
+  </script>
+  <script type="speculationrules">
+    { "prerender": [{ "source": "document", "eagerness": "moderate",
+        "where": { "and": [ { "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [href^=mailto], [data-no-prerender]" } } ] } }] }
+  </script>
+  <script type="module" crossorigin src="/la-voz-directiva-demo/estatico/assets/main-aCcC_9Tb.js?v=mxj9bq2w"></script>
+  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/newsletter-CqeS6-X6.js?v=mxj9bq2w">
+  <link rel="modulepreload" crossorigin href="/la-voz-directiva-demo/estatico/assets/data-B_rw2wG-.js?v=mxj9bq2w">
+  <link rel="stylesheet" crossorigin href="/la-voz-directiva-demo/estatico/assets/newsletter-DgOzbdfo.css?v=mxj9bq2w">
 </head>
 <body data-theme="night" data-page="home">
+  <div id="curtain" aria-hidden="true"><div class="ct-in"><span class="ct-logo"><span class="ct-logo__top">LA V<svg viewBox="0 0 100 100"><circle cx="52" cy="47" r="37" fill="none" stroke="currentColor" stroke-width="14" /><path d="M27 72 13 95l29-12z" fill="currentColor" /><circle cx="38" cy="47" r="5.5" fill="currentColor" /><circle cx="52" cy="47" r="5.5" fill="currentColor" /><circle cx="66" cy="47" r="5.5" fill="currentColor" /></svg>Z</span><span class="ct-logo__bot">DIRECTIVA</span></span></div></div>
   <a class="skip" href="#main">Saltar al contenido</a>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -126,9 +149,8 @@
     <!-- CIFRAS -->
     <section class="stats" data-theme="night" aria-label="La Voz Directiva en cifras">
       <ul class="wrap stats__list">
-        <li><p class="stat__n"><span data-stat="videos">600</span><em>+</em></p><p class="stat__l">vídeos publicados en YouTube</p></li>
-        <li><p class="stat__n"><span data-stat="subs">8,7</span><em>K</em></p><p class="stat__l">suscriptores en el canal</p></li>
-        <li><p class="stat__n"><em>+</em><span data-stat="leaders">40</span></p><p class="stat__l">líderes entrevistados</p></li>
+        <li><p class="stat__n"><span data-stat="convs">49</span></p><p class="stat__l">conversaciones directivas en YouTube</p></li>
+        <li><p class="stat__n"><span data-stat="subs">8,8</span><em>K</em></p><p class="stat__l">suscriptores en el canal</p></li>
         <li><p class="stat__n"><span data-stat="hours">30</span><em>h</em></p><p class="stat__l">de conversación en los últimos episodios</p></li>
       </ul>
     </section>
@@ -214,8 +236,8 @@
           <p style="margin-top:1rem">Conversamos con empresarios, emprendedores, líderes y expertos para ayudar a quienes están construyendo, decidiendo y liderando a hacer mejores negocios, liderar mejor y crecer también como personas. Buscamos conversaciones con profundidad, humanidad y aprendizajes prácticos.</p>
           <p style="margin-top:1rem">Creemos que resultados e impacto positivo pueden ir de la mano: <span class="serif">crecer haciendo crecer.</span></p>
           <div class="hosts__people">
-            <div class="person"><h3>David Zabala Alaba</h3><div class="person__socs"><a class="person__soc" href="https://www.linkedin.com/in/davidzabalaba/" target="_blank" rel="noopener" aria-label="LinkedIn de David Zabala"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a><a class="person__soc" href="https://www.instagram.com/davidzabalaba/" target="_blank" rel="noopener" aria-label="Instagram de David Zabala"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a></div><p>Emprendedor de impacto, divulgador y formador en crecimiento empresarial y consultor estratégico especializado en negocio y marca.</p></div>
-            <div class="person"><h3>Sol Busca</h3><div class="person__socs"><a class="person__soc" href="https://www.linkedin.com/in/sol-busca/" target="_blank" rel="noopener" aria-label="LinkedIn de Sol Busca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a></div><p>Fundadora de la agencia En Clave de Sol, promotora de FuckUp Nights Donostia y especialista en comunicación estratégica y eventos con impacto.</p></div>
+            <div class="person"><h3>David Zabala Alaba</h3><p>Emprendedor de impacto, divulgador y formador en crecimiento empresarial y consultor estratégico especializado en negocio y marca.</p><div class="person__socs"><a class="person__soc" href="https://www.linkedin.com/in/davidzabalaba/" target="_blank" rel="noopener" aria-label="LinkedIn de David Zabala"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a><a class="person__soc" href="https://www.instagram.com/davidzabalaba/" target="_blank" rel="noopener" aria-label="Instagram de David Zabala"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a></div></div>
+            <div class="person"><h3>Sol Busca</h3><p>Fundadora de la agencia En Clave de Sol, promotora de FuckUp Nights Donostia y especialista en comunicación estratégica y eventos con impacto.</p><div class="person__socs"><a class="person__soc" href="https://www.linkedin.com/in/sol-busca/" target="_blank" rel="noopener" aria-label="LinkedIn de Sol Busca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a></div></div>
           </div>
         </div>
       </div>
@@ -265,9 +287,7 @@
     <!-- INVITADOS -->
     <section class="guests" data-theme="night" aria-labelledby="guests-t">
       <div class="wrap guests__head">
-        <p class="kicker">Por el micrófono han pasado</p>
         <h2 class="h2" id="guests-t" data-split>Líderes que <span class="serif">lo han vivido.</span></h2>
-        <p class="lead">Directivas, fundadores, deportistas, médicos e inversores que comparten lo que no se cuenta en una nota de prensa.</p>
       </div>
       <div class="guests__strip"><img src="/la-voz-directiva-demo/estatico/img/invitados.jpg" alt="Collage con los rostros de invitados de La Voz Directiva junto a los presentadores" width="2120" height="351" loading="lazy" decoding="async" /></div>
     </section>
@@ -297,24 +317,24 @@
             <div class="ccard__body">
               <span class="ccard__tag">Eventos en directo</span>
               <h3>Un evento a tu medida</h3>
-              <p>Llevamos La Voz Directiva a tu empresa o institución: entrevistas en directo, mesas redondas y charlas como «Desarrolla tu Voz Directiva». Ya lo hemos hecho, por ejemplo, con Deusto Emprende. <span class="pending">[PENDIENTE: lista de eventos]</span></p>
-              <a class="btn" href="mailto:lavozdirectiva@gmail.com?subject=Evento%20a%20medida%20con%20La%20Voz%20Directiva"><span>Organicemos tu evento</span></a>
+              <p>Llevamos La Voz Directiva a tu empresa o institución: entrevistas en directo, mesas redondas y charlas como «Desarrolla tu Voz Directiva».</p>
+              <a class="btn" href="#evento" data-evento><span>Organicemos tu evento</span></a>
             </div>
-            <div class="ccard__photos" aria-label="Fotos de eventos (pendientes)">
-              <figure class="ccard__ph ccard__ph--a"><span class="pending">[PENDIENTE: foto evento 1]</span></figure>
-              <figure class="ccard__ph"><span class="pending">[PENDIENTE: foto evento 2]</span></figure>
-              <figure class="ccard__ph"><span class="pending">[PENDIENTE: foto evento 3]</span></figure>
+            <div class="ccard__photos" aria-label="Fotos de eventos">
+              <button class="ccard__ph ccard__ph--a" type="button" data-gal="sh" aria-label="Ampliar foto del evento en The Social Hub"><img src="/la-voz-directiva-demo/estatico/img/eventos/social-hub-1-sm.jpg" alt="Entrevista en directo de La Voz Directiva ante público en The Social Hub" loading="lazy" decoding="async" /></button>
+              <button class="ccard__ph" type="button" data-gal="de" aria-label="Ampliar foto de la grabación en Deusto Emprende"><img src="/la-voz-directiva-demo/estatico/img/eventos/deusto-plato-sm.jpg" alt="Grabación de La Voz Directiva en Deusto Emprende" loading="lazy" decoding="async" /></button>
+              <button class="ccard__ph ccard__ph--more" type="button" data-gal="more" aria-label="Ver más fotos de eventos"><img src="/la-voz-directiva-demo/estatico/img/eventos/adegi-1-sm.jpg" alt="Grabación de una entrevista de La Voz Directiva" loading="lazy" decoding="async" /><span class="ccard__more">+5 fotos</span></button>
             </div>
           </div>
           <div class="ccard">
             <h3>Sé nuestro invitado</h3>
             <p>Buscamos directivos, emprendedores y profesionales con experiencias que inspiren y enseñen. Si tienes una historia que contar, queremos escucharla.</p>
-            <a class="btn" href="mailto:lavozdirectiva@gmail.com?subject=Quiero%20ser%20invitado%20en%20La%20Voz%20Directiva"><span>Quiero ser invitado</span></a>
+            <a class="btn" href="mailto:lavozdirectiva@gmail.com?subject=Quiero%20ser%20invitado%20en%20La%20Voz%20Directiva&amp;body=%C2%A1Buenas%2C%20David%20y%20Sol%21%0A%0AMe%20gustar%C3%ADa%20participar%20como%20invitado/a%20en%20La%20Voz%20Directiva.%0A%0AOs%20cuento%20un%20poco%20sobre%20m%C3%AD%3A%0A-%20Nombre%20y%20apellidos%3A%0A-%20Cargo%20y%20empresa%3A%0A-%20LinkedIn%20o%20web%3A%0A-%20De%20qu%C3%A9%20me%20gustar%C3%ADa%20hablar%20%28mi%20historia%20o%20experiencia%29%3A%0A%0A%C2%A1Gracias%20y%20un%20saludo%21"><span>Quiero ser invitado</span></a>
           </div>
           <div class="ccard">
             <h3>Colabora con nosotros</h3>
             <p>Patrocinio, contenidos conjuntos o alianzas con marcas y expertos afines. Conecta con una audiencia de empresarios, directivos y emprendedores.</p>
-            <a class="btn" href="mailto:lavozdirectiva@gmail.com?subject=Colaboraci%C3%B3n%20con%20La%20Voz%20Directiva"><span>Hablemos</span></a>
+            <a class="btn" href="mailto:lavozdirectiva@gmail.com?subject=Colaboraci%C3%B3n%20con%20La%20Voz%20Directiva&amp;body=%C2%A1Buenas%2C%20David%20y%20Sol%21%0A%0AMe%20gustar%C3%ADa%20hablar%20con%20vosotros%20sobre%20una%20posible%20colaboraci%C3%B3n%20con%20La%20Voz%20Directiva.%0A%0A-%20Nombre%20y%20apellidos%3A%0A-%20Empresa%20o%20marca%3A%0A-%20Qu%C3%A9%20tipo%20de%20colaboraci%C3%B3n%20me%20interesa%20%28patrocinio%2C%20contenido%20conjunto%2C%20alianza%E2%80%A6%29%3A%0A-%20Breve%20explicaci%C3%B3n%20de%20la%20idea%3A%0A-%20Tel%C3%A9fono%20%28opcional%29%3A%0A%0A%C2%A1Gracias%20y%20un%20saludo%21"><span>Hablemos</span></a>
           </div>
         </div>
       </div>
@@ -331,7 +351,7 @@
   </main>
 
   <!-- POP-UP NEWSLETTER -->
-  <dialog class="nlpop" aria-labelledby="nlpop-t">
+  <dialog data-lenis-prevent class="nlpop" aria-labelledby="nlpop-t">
     <button class="nlpop__x" type="button" data-nl-close aria-label="Cerrar">×</button>
     <div class="nlpop__form-wrap">
       <p class="nlpop__tag">Newsletter</p>
@@ -339,13 +359,15 @@
       <p class="nlpop__d">Nuevos episodios, invitados y lo mejor de cada conversación, directo a tu correo.</p>
       <form class="nlpop__form" novalidate>
         <div class="nlpop__row">
-          <label><span>Nombre</span><input name="nombre" type="text" autocomplete="given-name" required /></label>
-          <label><span>Apellido</span><input name="apellido" type="text" autocomplete="family-name" required /></label>
+          <label><span>Nombre <b class="req" aria-hidden="true">*</b></span><input name="nombre" type="text" autocomplete="given-name" required /></label>
+          <label><span>Apellido <b class="req" aria-hidden="true">*</b></span><input name="apellido" type="text" autocomplete="family-name" required /></label>
         </div>
-        <label><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
-        <p class="nlpop__err" role="alert" hidden>Rellena tu nombre, apellido y un email válido.</p>
+        <label><span>Email <b class="req" aria-hidden="true">*</b></span><input name="email" type="email" autocomplete="email" required /></label>
+        <p class="nlpop__err" role="alert" hidden>Rellena tu nombre, apellido y un email válido, y marca la casilla de la política de privacidad.</p>
+        <label class="nlpop__ck"><input type="checkbox" name="acepto" value="si" required /><span><b class="req" aria-hidden="true">*</b> He leído la <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">política de privacidad</a> y quiero recibir la newsletter de La Voz Directiva.</span></label>
+        <p class="nlpop__req"><b class="req">*</b> Campos obligatorios</p>
         <button class="btn nlpop__send" type="submit"><span>Suscribirme</span></button>
-        <p class="nlpop__legal">Solo te escribiremos sobre La Voz Directiva. Puedes darte de baja cuando quieras. <span class="pending">[PENDIENTE: enlace a privacidad]</span></p>
+        <p class="nlpop__legal"><b>Responsable:</b> En Clave de Sol Comunicación y Eventos, S.L.U. <b>Finalidad:</b> enviarte la newsletter de La Voz Directiva. <b>Legitimación:</b> tu consentimiento. <b>Destinatarios:</b> no se ceden datos a terceros, salvo a nuestros proveedores de correo y envío. <b>Derechos:</b> acceso, rectificación, supresión y demás, escribiendo a lavozdirectiva@gmail.com. Puedes darte de baja cuando quieras. <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">Más información</a>.</p>
       </form>
     </div>
     <div class="nlpop__ok" hidden>
@@ -356,6 +378,69 @@
     </div>
   </dialog>
 
+
+
+  <!-- FORMULARIO DE EVENTO A MEDIDA -->
+  <dialog data-lenis-prevent class="nlpop evpop" aria-labelledby="evpop-t">
+    <button class="nlpop__x" type="button" data-ev-close aria-label="Cerrar">×</button>
+    <div class="evpop__form-wrap">
+      <p class="nlpop__tag">Eventos en directo</p>
+      <h2 class="nlpop__t" id="evpop-t">Organicemos tu evento <span class="serif">y llevemos La Voz Directiva a tu empresa.</span></h2>
+      <p class="nlpop__d">Cuéntanos qué tienes en mente y te respondemos con una propuesta.</p>
+      <form class="nlpop__form" novalidate>
+        <div class="nlpop__row">
+          <label><span>Nombre <b class="req" aria-hidden="true">*</b></span><input name="nombre" type="text" autocomplete="given-name" required /></label>
+          <label><span>Apellidos <b class="req" aria-hidden="true">*</b></span><input name="apellidos" type="text" autocomplete="family-name" required /></label>
+        </div>
+        <div class="nlpop__row">
+          <label><span>Email <b class="req" aria-hidden="true">*</b></span><input name="email" type="email" autocomplete="email" required /></label>
+          <label><span>Teléfono</span><input name="telefono" type="tel" autocomplete="tel" /></label>
+        </div>
+        <div class="nlpop__row">
+          <label><span>Empresa u organización <b class="req" aria-hidden="true">*</b></span><input name="empresa" type="text" autocomplete="organization" required /></label>
+          <label><span>Cargo</span><input name="cargo" type="text" autocomplete="organization-title" /></label>
+        </div>
+        <label><span>Tipo de evento <b class="req" aria-hidden="true">*</b></span><select name="tipo" required>
+          <option value="">Elige una opción</option>
+          <option>Entrevista en directo</option>
+          <option>Mesa redonda</option>
+          <option>Charla «Desarrolla tu Voz Directiva»</option>
+          <option>Grabación de un episodio en vuestras instalaciones</option>
+          <option>Otro (lo explico abajo)</option>
+        </select></label>
+        <div class="nlpop__row">
+          <label><span>Fecha aproximada</span><input name="fecha" type="text" placeholder="Ej.: marzo de 2027" /></label>
+          <label><span>Ciudad o lugar</span><input name="lugar" type="text" /></label>
+        </div>
+        <div class="nlpop__row">
+          <label><span>Nº de asistentes aprox.</span><input name="asistentes" type="text" inputmode="numeric" /></label>
+          <label><span>Público</span><input name="publico" type="text" placeholder="Ej.: equipo directivo, alumnos…" /></label>
+        </div>
+        <label><span>Cuéntanos qué necesitas <b class="req" aria-hidden="true">*</b></span><textarea name="mensaje" rows="4" required placeholder="Objetivo del evento, temas que os interesan, formato…"></textarea></label>
+        <p class="nlpop__err" role="alert" hidden>Rellena los campos obligatorios con un email válido y marca la casilla de la política de privacidad.</p>
+        <label class="nlpop__ck"><input type="checkbox" name="acepto" value="si" required /><span><b class="req" aria-hidden="true">*</b> He leído la <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">política de privacidad</a> y acepto que tratéis mis datos para responder a mi solicitud.</span></label>
+        <p class="nlpop__req"><b class="req">*</b> Campos obligatorios</p>
+        <button class="btn nlpop__send" type="submit"><span>Enviar solicitud</span></button>
+        <p class="nlpop__legal"><b>Responsable:</b> En Clave de Sol Comunicación y Eventos, S.L.U. <b>Finalidad:</b> responder a tu solicitud y preparar la propuesta del evento. <b>Legitimación:</b> tu consentimiento y la aplicación de medidas precontractuales. <b>Destinatarios:</b> no se ceden datos a terceros, salvo a nuestro proveedor de correo. <b>Derechos:</b> acceso, rectificación, supresión y demás, escribiendo a lavozdirectiva@gmail.com. <a href="/la-voz-directiva-demo/estatico/privacidad.html" target="_blank">Más información</a>.</p>
+      </form>
+    </div>
+    <div class="evpop__ok" hidden>
+      <p class="nlpop__tag">¡Gracias!</p>
+      <h2 class="nlpop__t">Ya casi está, <span class="serif" data-ev-name></span>.</h2>
+      <p class="nlpop__d">Se ha abierto tu correo con la solicitud ya escrita: solo tienes que darle a enviar. Te responderemos lo antes posible.</p>
+      <button class="btn" type="button" data-ev-close><span>Cerrar</span></button>
+    </div>
+  </dialog>
+
+  <!-- GALERÍA DE EVENTOS -->
+  <dialog data-lenis-prevent class="lb" aria-label="Fotos de eventos">
+    <figure class="lb__fig"><img class="lb__img" alt="" /></figure>
+    <button class="lb__btn lb__prev" type="button" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-arrow" /></svg></button>
+    <button class="lb__btn lb__next" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#i-arrow" /></svg></button>
+    <button class="lb__x" type="button" aria-label="Cerrar">×</button>
+    <p class="lb__n" aria-live="polite"></p>
+  </dialog>
+
   <footer class="footer">
     <div class="wrap">
       <p class="footer__big" aria-hidden="true">La V<span class="ht__o"><svg class="bubble"><use href="#bubble" /></svg></span>z</p>
@@ -364,7 +449,7 @@
         <nav aria-label="Pie de página"><h2>Explora</h2><ul><li><a href="https://www.youtube.com/@lavozdirectiva_/videos" target="_blank" rel="noopener">Todos los episodios</a></li><li><a href="#temas">Temas</a></li><li><a href="#presentadores">Quiénes somos</a></li><li><a href="#colabora">Colabora</a></li></ul></nav>
         <div><h2>Contacto</h2><ul><li><a href="mailto:lavozdirectiva@gmail.com">lavozdirectiva@gmail.com</a></li><li><a href="https://www.youtube.com/@lavozdirectiva_" target="_blank" rel="noopener">YouTube</a> · <a href="https://open.spotify.com/show/1nNjMTsOktDxukSobArgyw" target="_blank" rel="noopener">Spotify</a> · <a href="https://www.instagram.com/lavozdirectiva/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/lavozdirectiva" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.tiktok.com/@lavozdirectiva" target="_blank" rel="noopener">TikTok</a> · <a href="https://x.com/lavozdirectiva" target="_blank" rel="noopener">X</a></li></ul></div>
       </div>
-      <div class="footer__row"><p>© 2026 La Voz Directiva</p><p>Aviso legal · Privacidad · Cookies <span class="pending">[PENDIENTE]</span></p></div>
+      <div class="footer__row"><p>© 2026 La Voz Directiva</p><p class="legal-links"><a href="/la-voz-directiva-demo/estatico/aviso-legal.html">Aviso legal</a> · <a href="/la-voz-directiva-demo/estatico/privacidad.html">Privacidad</a> · <a href="/la-voz-directiva-demo/estatico/cookies.html">Cookies</a></p></div>
     </div>
   </footer>
 
